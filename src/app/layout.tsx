@@ -1,25 +1,15 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import { syne, outfit } from "./fonts";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "ResumeAI - AI-Powered Resume Builder That Gets You Hired",
-  description: "Build a professional resume in minutes with AI-written bullet points. ATS-optimized, beautiful templates, instant PDF export.",
-  keywords: "AI resume builder, resume writer, ATS resume, professional resume, CV builder",
+  title: "ResumeAI - AI Resume Builder That Gets You Hired",
+  description: "Staring at a blank resume? AI writes your bullet points. ATS optimization built in. Go from blank page to interview-ready resume in 10 minutes.",
+  keywords: "AI resume builder, resume writer, ATS resume, professional resume, CV builder, resume AI",
   openGraph: {
-    title: "ResumeAI - AI-Powered Resume Builder",
-    description: "Build a professional resume in minutes with AI.",
+    title: "ResumeAI - AI Resume Builder That Gets You Hired",
+    description: "AI writes your bullet points. ATS optimization built in. Interview-ready in 10 minutes.",
     type: "website",
   },
 };
@@ -31,7 +21,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+      <body className={`${syne.variable} ${outfit.variable} font-body antialiased`}>
         {children}
         <Analytics />
       </body>
